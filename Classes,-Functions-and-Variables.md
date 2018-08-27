@@ -1,3 +1,7 @@
+# Classes, Functions and Variables
+**Content:**
+* 
+
 ## Classes
 
 Class decloration:
@@ -91,6 +95,17 @@ Constant declaration
 feature
     name: INTEGER = 0 -- after that, it cannot be changed
 ```
+
+Local variables - using `local` keyword:
+``` eiffel
+feature
+    some_function(param: STRING)
+        local
+            local_var: STRING -- note, that you do not need to initialize local variables of reference type
+        do
+            local_var := param -- ca be used only inside current function
+        end
+```
 ### Fetures visibility
 To make function/variable accessisble only for certain class(es) use `{CLASS1}` or `{CLASS1, CLASS2}`:
 ``` eiffel
@@ -109,4 +124,15 @@ feature{NONE} -- in this case, name and some_action() will be only accessible in
     some_action
         do
         end
+```
+You can define different visibility scopes in one class:
+``` eiffel
+class C
+    feature{A, B} -- only accessible inside parent class, A and B
+        name: STRING
+    feature{A} -- only accessible inside parent class and A
+        age: INTEGER
+    feature{NONE} -- only accessible inside parent class
+        age: INTEGER
+end
 ```
