@@ -3,3 +3,5 @@
 ### (Under active development)
 
 Here you can find Eiffel docs.
+
+If you want to contribute, contact me on telegram: @valentun
