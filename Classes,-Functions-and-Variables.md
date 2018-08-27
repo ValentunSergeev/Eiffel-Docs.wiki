@@ -3,7 +3,7 @@
 * [Classes](#classes)
 * [Functions](#functions)
 * [Variables](#variables)
-* [Features visibility](#fetures-visibility)
+* [Features visibility](#features-visibility)
 
 
 ## Classes
@@ -110,7 +110,7 @@ feature
             local_var := param -- ca be used only inside current function
         end
 ```
-### Fetures visibility
+### Features visibility
 To make function/variable accessisble only for certain class(es) use `{CLASS1}` or `{CLASS1, CLASS2}`:
 ``` eiffel
 feature{A, B} -- in this case, name and some_action() will be only accessible inside parent class, A and B
