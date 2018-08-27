@@ -1,5 +1,7 @@
 # Control flow
-Here you can find docs for branching and loops.
+### Content
+* [Branching](#branching)
+* [Loops](#loops)
 
 ## Branching
 One-branch if statement
