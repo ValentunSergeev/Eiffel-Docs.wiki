@@ -13,4 +13,4 @@ Here you can find Eiffel docs.
 - [ ] Operators
 - [ ] May be something else
 
-If you want to contribute, contact me on telegram: @valentun
+If you want to contribute or find any types/mistaces, please contact me on telegram: @valentun
