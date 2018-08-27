@@ -9,7 +9,7 @@ Here you can find Eiffel docs.
 - [x] [Classes, variables and functions](https://github.com/ValentunSergeev/Eiffel-Docs/wiki/Classes,-Functions-and-Variables)
 - [x] [Conditions](https://github.com/ValentunSergeev/Eiffel-Docs/wiki/Control-flow#branching)
 - [ ] Loops
-- [ ] Inheratance
+- [ ] Inheritance
 - [ ] Operators
 - [ ] May be something else
 
