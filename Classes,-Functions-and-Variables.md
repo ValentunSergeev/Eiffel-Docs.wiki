@@ -55,3 +55,58 @@ feature
         end
 end
 ```
+
+## Variables
+Variable declaration (non-reference types)
+``` eiffel
+feature
+    name: INTEGER
+```
+For reference types (STRING + all user-written classes) you must initialize variable in the constructor:
+``` eiffel
+create
+    init
+feature
+    name: INTEGER
+
+    init
+        do
+            name := "Name"
+        end
+```
+
+Setter for variable
+``` eiffel
+feature
+    name: INTEGER assign set_name
+
+    set_name(new_name: STRING)
+        do
+            name := new_name
+        end
+```
+
+Constant declaration
+``` eiffel
+feature
+    name: INTEGER = 0 -- after that, it cannot be changed
+```
+### Fetures visibility
+To make function/variable accessisble only for certain class(es) use `{CLASS1}` or `{CLASS1, CLASS2}`:
+``` eiffel
+feature{A, B} -- in this case, name and some_action() will be only accessible inside parent class, A and B
+    name: STRING
+
+    some_action
+        do
+        end
+```
+
+``` eiffel
+feature{NONE} -- in this case, name and some_action() will be only accessible inside parent class
+    name: STRING
+
+    some_action
+        do
+        end
+```
