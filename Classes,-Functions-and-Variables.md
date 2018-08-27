@@ -59,7 +59,7 @@ feature
     query(param1: CLASS1; param2: CLASS2): RETURN_CLASS
         do
             -- do something
-            Result := some_variable -- set return result of the function
+            Result := some_variable -- set return value of the function
         end
 end
 ```
