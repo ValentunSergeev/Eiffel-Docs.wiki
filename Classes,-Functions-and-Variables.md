@@ -31,7 +31,7 @@ end
 
 ## Functions
 
-Command (fuctions with no return parameter) declaration
+Command (fuction with no return value) declaration
 ``` eiffel
 feature
     -- some code
@@ -52,7 +52,7 @@ feature
 end
 ```
 
-Query (fuctions with no return parameter)
+Query (fuction with the return value)
 ``` eiffel
 feature
     -- some code
