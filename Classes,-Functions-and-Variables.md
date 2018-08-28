@@ -8,7 +8,7 @@
 
 ## Classes
 
-Class decloration:
+Class declaration:
 ``` eiffel
 class
     APPLICATION
