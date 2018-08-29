@@ -68,3 +68,12 @@ loop
     -- some actions
 end
 ```
+Do while loop
+``` eiffel
+from
+    -- some actions
+until not condition
+loop
+    -- some actions again
+end
+```
