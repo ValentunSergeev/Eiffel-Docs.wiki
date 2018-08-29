@@ -77,3 +77,15 @@ loop
     -- some actions again
 end
 ```
+Across loop (goes through an iterable object)
+``` eiffel
+across iterable as it loop
+    -- some actions with current item (it.item)
+end
+```
+Across int interval loop (similar to for loop)
+``` eiffel
+across 1 |..| 10 as it loop
+    -- some actions, will be repeated 10 times
+end
+```
