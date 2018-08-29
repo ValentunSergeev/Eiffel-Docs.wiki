@@ -42,4 +42,29 @@ else
 end
 ```
 ## Loops
-TODO
+For loop (increment, including last value)
+``` eiffel
+from i := 1
+until i > 10
+loop
+    -- some actions, will be repeated 10 times
+    i := i+1 
+end
+```
+For loop (increment, excluding last value)
+``` eiffel
+from i := 1
+until i >= 10
+loop
+    -- some actions, will be repeated 9 times
+    i := i+1
+end
+```
+While loop
+``` eiffel
+from
+until not condition
+loop
+    -- some actions
+end
+```
