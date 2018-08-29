@@ -68,14 +68,14 @@ end
 Variable declaration (non-reference types)
 ``` eiffel
 feature
-    name: INTEGER
+    name: STRING
 ```
 For reference types (STRING + all user-written classes) you must initialize variable in the constructor:
 ``` eiffel
 create
     init
 feature
-    name: INTEGER
+    name: STRING
 
     init
         do
@@ -86,7 +86,7 @@ feature
 Setter for variable
 ``` eiffel
 feature
-    name: INTEGER assign set_name
+    name: STRING assign set_name
 
     set_name(new_name: STRING)
         do
@@ -97,7 +97,7 @@ feature
 Constant declaration
 ``` eiffel
 feature
-    name: INTEGER = 0 -- after that, it cannot be changed
+    id: INTEGER = 0 -- after that, it cannot be changed
 ```
 
 Local variables - using `local` keyword:
