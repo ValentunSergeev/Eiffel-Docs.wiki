@@ -107,7 +107,7 @@ feature
         local
             local_var: STRING -- note, that you do not need to initialize local variables of reference type
         do
-            local_var := param -- ca be used only inside current function
+            local_var := param -- can be used only inside current function
         end
 ```
 ### Features visibility
