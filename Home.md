@@ -8,7 +8,7 @@ Here you can find Eiffel docs.
 **TODO List**
 - [x] [Classes, variables and functions](https://github.com/ValentunSergeev/Eiffel-Docs/wiki/Classes,-Functions-and-Variables)
 - [x] [Conditions](https://github.com/ValentunSergeev/Eiffel-Docs/wiki/Control-flow#branching)
-- [ ] Loops
+- [x] [Loops](https://github.com/ValentunSergeev/Eiffel-Docs/wiki/Control-flow#loops)
 - [ ] Inheritance
 - [ ] Operators
 - [ ] May be something else
