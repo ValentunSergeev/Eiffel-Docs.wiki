@@ -64,6 +64,17 @@ feature
 end
 ```
 
+Parameters with the same type can be declared in more compact way
+``` eiffel
+feature
+    -- some code
+    fucntion_with_params(param1, param2, param3: INTEGER; param4: STRING)
+        do
+            -- do something
+        end
+end
+```
+
 ## Variables
 Variable declaration (non-reference types)
 ``` eiffel
@@ -81,6 +92,11 @@ feature
         do
             name := "Name"
         end
+```
+You mark variable is `detachable`, in this case it will accept Void value (And you do not need to initialize it)
+``` eiffel
+feature
+    name: detachable STRING
 ```
 
 Setter for variable
